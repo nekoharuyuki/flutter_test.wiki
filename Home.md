@@ -15,3 +15,9 @@ $ flutter run
 ## FlutterやDartのパッケージ
 FlutterやDartの各種パッケージは、「Dart packages」で探せます。
 * [Dart packages](https://pub.dev/)
+
+Flutterでは、外部パッケージなどの依存関係やアプリの設定は pubspec.yaml に記述します。
+```
+$ flutter packages get
+```
+pubspec.yamlに記載された外部パッケージなどが取得され、使えるようになります。
