@@ -11,3 +11,7 @@ Flutter (フラッター) は、Googleによって開発されたフリーかつ
 $ open -a Simulator
 $ flutter run
 ```
+
+## FlutterやDartのパッケージ
+FlutterやDartの各種パッケージは、「Dart packages」で探せます。
+* [Dart packages](https://pub.dev/)
